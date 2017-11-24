@@ -35,8 +35,7 @@
           *ETCD: It stores the persistent master state. While othe components watch ETCD for changes to bring 
            themselves into desired state.
 
-`                 ETCD is an Opensource distributed key-value store that provides shared configuration and service `
-                 `discovery for container linux clusters.`
+`                 ETCD is an Opensource distributed key-value store that provides shared configuration and service discovery for container linux clusters.`
 
                  `It comes by default with all master nodes. It can be run standalone(Optionally).`
 

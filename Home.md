@@ -1,11 +1,9 @@
 # OpenShift-KnowledgeBase
-OpenShift learning
 
-# OpenShift Container Platform 3.6- Installation
 0. OpenShift Architecture and Components
-Architecture
+###Architecture
 
-Infrastructure components:
+##Infrastructure components:
   Kubernetes Infra:
     Kubernetes manages containerised application across a set of container or hosts and provide mechanisms for deployment, maintenance and application scaling. The Docker service packages: instantiates and runs containerisd application.
     Kubernetes Cluster contains one or more masters and set of nodes.

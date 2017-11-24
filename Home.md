@@ -7,8 +7,8 @@
 ### Infrastructure components:
    **Kubernetes Infra:**
      `Kubernetes manages containerised application across a set of container or hosts and provide mechanisms for deployment, maintenance and application scaling. The Docker service packages: instantiates and runs containerisd application.`
-    Kubernetes Cluster contains one or more masters and set of nodes.
-    OCP 3.6 uses Kubernetes 1.6 & docker 1.12
+    `Kubernetes Cluster contains one or more masters and set of nodes.`
+    `OCP 3.6 uses Kubernetes 1.6 & docker 1.12`
     
     **** Componets:
       * Master : Consists of API server, Repication Conttoller,scheduler, Datastore

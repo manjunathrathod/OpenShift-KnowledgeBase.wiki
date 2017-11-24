@@ -1,6 +1,7 @@
 # OpenShift-KnowledgeBase
 
 0. OpenShift Architecture and Components
+
 ###Architecture
 
 ##Infrastructure components:

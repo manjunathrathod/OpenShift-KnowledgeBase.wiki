@@ -12,9 +12,11 @@
 
     `OCP 3.6 uses Kubernetes 1.6 & docker 1.12`
     
-    **** Componets:
+    **Componets:**
       * Master : Consists of API server, Repication Conttoller,scheduler, Datastore
+
       * AppNode: Pods
+
       * InfraNode: Router/Registry, Metrics/EFK
       
       **** Master: It contains master componets, including API server, Controller manager server & ETCD. Master manages nodes in                 its kubernetes cluster and schedules pods to run on nodes.

@@ -1,8 +1,8 @@
 # OpenShift-KnowledgeBase
 
-##OpenShift Architecture and Components
+# OpenShift Architecture and Components
 
-##Architecture
+# Architecture
 
 ##Infrastructure components:
   Kubernetes Infra:

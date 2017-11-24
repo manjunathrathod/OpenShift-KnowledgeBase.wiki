@@ -28,12 +28,13 @@
        
        **Master Components:**
 
-          *API Server : It validates & configues the data for pods,services and replication controllers. Assigns 
-           pods to nodes & synchronizes pod information with service configuration. It can be run as standalone 
-           process
+          *API Server : 
 
-          *ETCD: It stores the persistent master state. While othe components watch ETCD for changes to bring 
-           themselves into desired state.
+`It validates & configues the data for pods,services and replication controllers. Assigns pods to nodes & synchronizes pod information with service configuration. It can be run as standalone process`
+
+          *ETCD: 
+
+`It stores the persistent master state. While othe components watch ETCD for changes to bring themselves into desired state.`
 
 `                 ETCD is an Opensource distributed key-value store that provides shared configuration and service discovery for container linux clusters.`
 

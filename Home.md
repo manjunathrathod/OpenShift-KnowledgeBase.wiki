@@ -14,11 +14,11 @@
     
     **Componets:**
 
-      * Master : Consists of API server, Repication Conttoller,scheduler, Datastore
+*       Master : Consists of API server, Repication Conttoller,scheduler, Datastore
 
-      * AppNode: Pods
+*       AppNode: Pods
 
-      * InfraNode: Router/Registry, Metrics/EFK
+*       InfraNode: Router/Registry, Metrics/EFK
       
       **** Master: It contains master componets, including API server, Controller manager server & ETCD. Master manages nodes in                 its kubernetes cluster and schedules pods to run on nodes.
         Master Components:

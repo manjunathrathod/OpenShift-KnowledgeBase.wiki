@@ -1,6 +1,6 @@
 # OpenShift-KnowledgeBase
 
-# OpenShift Architecture and Components
+## OpenShift Architecture and Components
 
 # Architecture
 

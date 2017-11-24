@@ -5,17 +5,17 @@
 ### Architecture
 
 ### Infrastructure components:
-  ****Kubernetes Infra:
+  **** Kubernetes Infra:
     Kubernetes manages containerised application across a set of container or hosts and provide mechanisms for deployment, maintenance and application scaling. The Docker service packages: instantiates and runs containerisd application.
     Kubernetes Cluster contains one or more masters and set of nodes.
     OCP 3.6 uses Kubernetes 1.6 & docker 1.12
     
-    Componets:
-      Master : Consists of API server, Repication Conttoller,scheduler, Datastore
-      AppNode: Pods
-      InfraNode: Router/Registry, Metrics/EFK
+    **** Componets:
+      * Master : Consists of API server, Repication Conttoller,scheduler, Datastore
+      * AppNode: Pods
+      * InfraNode: Router/Registry, Metrics/EFK
       
-      Master: It contains master componets, including API server, Controller manager server & ETCD. Master manages nodes in                 its kubernetes cluster and schedules pods to run on nodes.
+      **** Master: It contains master componets, including API server, Controller manager server & ETCD. Master manages nodes in                 its kubernetes cluster and schedules pods to run on nodes.
         Master Components:
           *API Server : It validates & configues the data for pods,services and replication controllers. Assigns pods to nodes            & synchronizes pod information with service configuration. It can be run as standalone process
           *ETCD: It stores the persistent master state. While othe components watch ETCD for changes to bring themselves into            desired state.

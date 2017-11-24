@@ -13,6 +13,7 @@
     `OCP 3.6 uses Kubernetes 1.6 & docker 1.12`
     
     **Componets:**
+
       * Master : Consists of API server, Repication Conttoller,scheduler, Datastore
 
       * AppNode: Pods

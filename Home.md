@@ -37,11 +37,17 @@
 
 `                 ETCD is an Opensource distributed key-value store that provides shared configuration and service discovery for container linux clusters.`
 
-                 `It comes by default with all master nodes. It can be run standalone(Optionally).`
+`It comes by default with all master nodes. It can be run standalone(Optionally).`
 
-          *Controller Manager Server: The Controller Manager Server watches ETCD for changes to replication controller objects            and then uses the API to enforce the desired state.
-                 It can also be run as a standalone process. Several such process create a cluster with one active leader at a            time.
-          *HA Proxy: Optional, used when configuring highly-available masters with the native method to balance load between              API master endpoints.
+          *Controller Manager Server: 
+
+`The Controller Manager Server watches ETCD for changes to replication controller objects and then uses the API to enforce the desired state.`
+
+`It can also be run as a standalone process. Several such process create a cluster with one active leader at a time.`
+
+          *HA Proxy: 
+
+`Optional, used when configuring highly-available masters with the native method to balance load between           API master endpoints.`
           
 Core Concepts
 Networking
